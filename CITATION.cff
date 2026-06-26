@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "AI Capex Fragility — open data and reproducible indicators"
+message: "If you use this data or these models, please cite it."
+type: dataset
+authors:
+  - name: "Divergent Compute"
+url: "https://www.divergentcompute.com"
+repository-code: "https://github.com/divergentcompute/ai-capex-fragility"
+license: MIT
+date-released: "2026-06-26"

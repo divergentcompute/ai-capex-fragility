@@ -1,0 +1,12 @@
+ticker,ppe_depreciable_usd_b,life_old_yr,life_new_yr,stated_benefit_usd_b,annual_dna_usd_b,impairment_usd_b,direction,source_note
+MSFT,NOT_SOURCED,4,6,3.7,22.0,NOT_SOURCED,stretch,"MSFT FY2023 10-K accn 0000950170-23-035122 (OI +$3.7B); FY2025 D&A MSFT XBRL CIK 0000789019"
+GOOGL,NOT_SOURCED,NOT_SOURCED,6,3.9,21.14,NOT_SOURCED,stretch,"GOOGL FY2023 10-K accn 0001652044-24-000022 (dep -$3.9B; NI +$3.0B); FY2025 D&A GOOGL FY2025 10-K accn 0001652044-26-000018"
+AMZN,NOT_SOURCED,6,5,NOT_SOURCED,41.86,1.4,shorten,"Amazon FY2025 10-K accn 0001018724-26-000004 (subset 6->5yr eff Jan 2025; +$1.4B dep; -$1.0B NI)"
+META,NOT_SOURCED,5,5.5,2.92,18.0,NOT_SOURCED,stretch,"Meta FY2025 10-K accn 0001628280-26-003942 (dep -$2.92B; NI +$2.59B; +$1.00/diluted share)"
+ORCL,43.522,5,6,NOT_SOURCED,3.867,NOT_SOURCED,stretch,"ORCL FY2025 10-K filed 2025-06-18 (5->6yr eff FY2025 Q1; dollar impact not quantified in filing)"
+CRWV,30.557,5,6,0.02,2.454,NOT_SOURCED,stretch,"CoreWeave FY2025 10-K Note 1 (5->6yr eff Jan 1 2023; FY2023 expense reduction $20M)"
+NVDA,NOT_SOURCED,,,NOT_SOURCED,1.3,NOT_SOURCED,na,"NVIDIA FY2025 10-K filed 2025-02-26 (fabless; I1 scored on ecosystem not own books)"
+AMD,NOT_SOURCED,,,NOT_SOURCED,0.521,NOT_SOURCED,na,"AMD FY2025 10-K filed 2026-02-04 (fabless; own dep immaterial; ecosystem I1 same as NVDA)"
+AVGO,2.53,,,NOT_SOURCED,0.574,NOT_SOURCED,na,"Broadcom FY2025 10-K filed 2025-12-18 (no useful-life change; intangible amort $8.2B separate)"
+TSM,NOT_SOURCED,,,NOT_SOURCED,NOT_SOURCED,NOT_SOURCED,na,"TSMC 20-F FY2024 filed 2025-04-17; FY2025 Consol. Report filed 2026-02-19 (all figures in NT$; see notes)"
+INTC,107.919,5,8,4.2,9.951,3.292,stretch,"Intel FY2024 10-K filed 2025-01-31 (5->8yr eff Jan 2023; dep -$4.2B per 8-K); Q3 2024 impairment $2.3B + accel dep $0.992B"
