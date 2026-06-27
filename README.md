@@ -28,7 +28,11 @@ Each script prints its key results to stdout and writes a figure to `figures/`. 
 
 ## On the circular-financing indicator (i4)
 
-Divergent Compute's fragility model includes a fourth indicator — circular financing among the model labs and their hyperscaler funders (the "recycling ratio"). Its methodology is described in the [brief](https://www.divergentcompute.com/brief). Its code and edge dataset are **not** included in this release: a refinement to the present-value horizon handling is in progress, and we don't publish code we wouldn't stand behind. It will be added once that lands. Revised in public — including the parts that aren't finished.
+Divergent Compute's fragility model includes a fourth indicator — circular financing among the model labs and their hyperscaler funders (the "recycling ratio"). Its methodology is described in the [brief](https://www.divergentcompute.com/brief).
+
+The **edge ledger** behind it is published here as open data — [`data/financing_edges.csv`](data/financing_edges.csv): every disclosed investment, compute commitment, supply, and markup across the AI-compute complex, each carrying its firmness in the source note (PRIMARY = SEC-filed with accession number; REPORTED = credible secondary; soft = LOI / "up to" / 13F estimate, excluded from headlines). The receipts are open — filter to PRIMARY for filed-only edges.
+
+The indicator's compute script is **held** for now: its recycling-ratio basis is being reconciled to the canonical funded-cash figure used in the brief, and we don't publish code we wouldn't stand behind. It follows once that lands — revised in public, including the parts that aren't finished.
 
 ## Data
 

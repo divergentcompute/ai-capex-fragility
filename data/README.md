@@ -23,3 +23,8 @@ Columns: `date` (YYYY-MM-DD), `close`.
 ## ground_truth.csv — ground-truth signal G(t)
 Quarterly standardized ground-truth deterioration series.
 Columns: `quarter`, `ai_layoff_share`, `insider_disc_bn`, `depr_phantom_bn`, `capex_gap_bn`.
+
+## financing_edges.csv — circular-financing edge ledger (indicator i4)
+The directed financing graph of the AI-compute complex: who invests in, buys compute from, supplies, or marks up whom. The compute script that *scores* i4 is held pending a recycling-basis reconciliation (see the main README); this file is the underlying evidence, published open.
+Columns: `from`, `to`, `type` (`invests` | `buys_compute` | `supplies` | `marks_up`), `amount_usd` (raw disclosed text — dollars where clean, otherwise share counts / GW / "up to" language; parse to USD only where unambiguous), `period`, `source_note`.
+Firmness is read from `source_note`: **PRIMARY** (SEC-filed, accession cited) > **REPORTED** (credible secondary) > **soft** (LOI / "up to" / 13F estimate — excluded from headline figures). Filter to PRIMARY for filed-only edges.
